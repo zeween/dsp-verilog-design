@@ -1,0 +1,74 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Fri Sep  5 08:31:15 2025
+| Host         : LAPTOP-AJRAFA9F running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file DSP_control_sets_placed.rpt
+| Design       : DSP
+| Device       : xc7vx485t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |     8 |
+| Unused register locations in slices containing registers |    18 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      2 |            1 |
+|      4 |            1 |
+|    16+ |            6 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               2 |            1 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |             356 |           63 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------+------------------+------------------+----------------+
+|  Clock Signal  | Enable Signal | Set/Reset Signal | Slice Load Count | Bel Load Count |
++----------------+---------------+------------------+------------------+----------------+
+|  CLK_IBUF_BUFG |               |                  |                1 |              2 |
+|  CLK_IBUF_BUFG |               | RSTCARRYIN_IBUF  |                1 |              4 |
+|  CLK_IBUF_BUFG |               | RSTOPMODE_IBUF   |                4 |             16 |
+|  CLK_IBUF_BUFG |               | RSTA_IBUF        |                6 |             36 |
+|  CLK_IBUF_BUFG |               | RSTD_IBUF        |                7 |             36 |
+|  CLK_IBUF_BUFG |               | RSTB_IBUF        |               14 |             72 |
+|  CLK_IBUF_BUFG |               | RSTC_IBUF        |               19 |             96 |
+|  CLK_IBUF_BUFG |               | RSTP_IBUF        |               12 |             96 |
++----------------+---------------+------------------+------------------+----------------+
+
+

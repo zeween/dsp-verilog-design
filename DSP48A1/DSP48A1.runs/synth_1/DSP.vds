@@ -1,0 +1,447 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Thu Sep  4 21:27:32 2025
+# Process ID: 620
+# Current directory: D:/verilog/starks/project of DSP/DSP48A1/DSP48A1.runs/synth_1
+# Command line: vivado.exe -log DSP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source DSP.tcl
+# Log file: D:/verilog/starks/project of DSP/DSP48A1/DSP48A1.runs/synth_1/DSP.vds
+# Journal file: D:/verilog/starks/project of DSP/DSP48A1/DSP48A1.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source DSP.tcl -notrace
+Command: synth_design -top DSP -part xc7vx485tffg1157-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 14308 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 434.648 ; gain = 73.535
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'DSP' [D:/verilog/starks/project of DSP/DSP.v:1]
+	Parameter A0REG bound to: 0 - type: integer 
+	Parameter A1REG bound to: 1 - type: integer 
+	Parameter B0REG bound to: 0 - type: integer 
+	Parameter B1REG bound to: 1 - type: integer 
+	Parameter CREG bound to: 1 - type: integer 
+	Parameter DREG bound to: 1 - type: integer 
+	Parameter MREG bound to: 1 - type: integer 
+	Parameter PREG bound to: 1 - type: integer 
+	Parameter CARRYINREG bound to: 1 - type: integer 
+	Parameter CARRYOUTREG bound to: 1 - type: integer 
+	Parameter OPMODEREG bound to: 1 - type: integer 
+	Parameter CARRYINSEL bound to: OPMODE5 - type: string 
+	Parameter B_INPUT bound to: DIRECT - type: string 
+	Parameter RSTTYPE bound to: SYNC - type: string 
+INFO: [Synth 8-6157] synthesizing module 'MUX' [D:/verilog/starks/project of DSP/MUX.v:1]
+	Parameter sel bound to: 1 - type: integer 
+	Parameter size bound to: 18 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MUX' (1#1) [D:/verilog/starks/project of DSP/MUX.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUX__parameterized0' [D:/verilog/starks/project of DSP/MUX.v:1]
+	Parameter sel bound to: 0 - type: integer 
+	Parameter size bound to: 18 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MUX__parameterized0' (1#1) [D:/verilog/starks/project of DSP/MUX.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUX__parameterized1' [D:/verilog/starks/project of DSP/MUX.v:1]
+	Parameter sel bound to: 1 - type: integer 
+	Parameter size bound to: 48 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MUX__parameterized1' (1#1) [D:/verilog/starks/project of DSP/MUX.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUX__parameterized2' [D:/verilog/starks/project of DSP/MUX.v:1]
+	Parameter sel bound to: 1 - type: integer 
+	Parameter size bound to: 8 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MUX__parameterized2' (1#1) [D:/verilog/starks/project of DSP/MUX.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUX__parameterized3' [D:/verilog/starks/project of DSP/MUX.v:1]
+	Parameter sel bound to: 1 - type: integer 
+	Parameter size bound to: 36 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MUX__parameterized3' (1#1) [D:/verilog/starks/project of DSP/MUX.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUX__parameterized4' [D:/verilog/starks/project of DSP/MUX.v:1]
+	Parameter sel bound to: 1 - type: integer 
+	Parameter size bound to: 1 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MUX__parameterized4' (1#1) [D:/verilog/starks/project of DSP/MUX.v:1]
+INFO: [Synth 8-226] default block is never used [D:/verilog/starks/project of DSP/DSP.v:59]
+INFO: [Synth 8-226] default block is never used [D:/verilog/starks/project of DSP/DSP.v:69]
+INFO: [Synth 8-6155] done synthesizing module 'DSP' (2#1) [D:/verilog/starks/project of DSP/DSP.v:1]
+WARNING: [Synth 8-3331] design MUX__parameterized1 has unconnected port cen
+WARNING: [Synth 8-3331] design MUX__parameterized4 has unconnected port cen
+WARNING: [Synth 8-3331] design MUX__parameterized3 has unconnected port cen
+WARNING: [Synth 8-3331] design MUX has unconnected port cen
+WARNING: [Synth 8-3331] design MUX__parameterized2 has unconnected port cen
+WARNING: [Synth 8-3331] design MUX__parameterized0 has unconnected port rst
+WARNING: [Synth 8-3331] design MUX__parameterized0 has unconnected port cen
+WARNING: [Synth 8-3331] design MUX__parameterized0 has unconnected port clk
+WARNING: [Synth 8-3331] design DSP has unconnected port CARRYIN
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[17]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[16]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[15]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[14]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[13]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[12]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[11]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[10]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[9]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[8]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[7]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[6]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[5]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[4]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[3]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[2]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[1]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 489.938 ; gain = 128.824
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 489.938 ; gain = 128.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 489.938 ; gain = 128.824
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7vx485tffg1157-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/moaaz/Downloads/Constraints_basys3_DSP.xdc]
+Finished Parsing XDC File [C:/Users/moaaz/Downloads/Constraints_basys3_DSP.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/moaaz/Downloads/Constraints_basys3_DSP.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/DSP_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/DSP_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 991.105 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:38 ; elapsed = 00:00:46 . Memory (MB): peak = 991.105 ; gain = 629.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx485tffg1157-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:38 ; elapsed = 00:00:46 . Memory (MB): peak = 991.105 ; gain = 629.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:38 ; elapsed = 00:00:46 . Memory (MB): peak = 991.105 ; gain = 629.992
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [D:/verilog/starks/project of DSP/DSP.v:44]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [D:/verilog/starks/project of DSP/DSP.v:78]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:38 ; elapsed = 00:00:47 . Memory (MB): peak = 991.105 ; gain = 629.992
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     49 Bit       Adders := 1     
+	   3 Input     49 Bit       Adders := 1     
+	   3 Input     18 Bit       Adders := 1     
++---Registers : 
+	               48 Bit    Registers := 2     
+	               36 Bit    Registers := 1     
+	               18 Bit    Registers := 3     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     49 Bit        Muxes := 1     
+	   4 Input     48 Bit        Muxes := 2     
+	   2 Input     48 Bit        Muxes := 1     
+	   2 Input     35 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module DSP 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     49 Bit       Adders := 1     
+	   3 Input     49 Bit       Adders := 1     
+	   3 Input     18 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     49 Bit        Muxes := 1     
+	   4 Input     48 Bit        Muxes := 2     
+	   2 Input     48 Bit        Muxes := 1     
+	   2 Input     35 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 2     
+Module MUX 
+Detailed RTL Component Info : 
++---Registers : 
+	               18 Bit    Registers := 1     
+Module MUX__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	               48 Bit    Registers := 1     
+Module MUX__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+Module MUX__parameterized3 
+Detailed RTL Component Info : 
++---Registers : 
+	               36 Bit    Registers := 1     
+Module MUX__parameterized4 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2800 (col length:140)
+BRAMs: 2060 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+DSP Report: Generating DSP MMUX/X_reg_reg, operation Mode is: (C+A2*B2)'.
+DSP Report: register A1MUX/X_reg_reg is absorbed into DSP MMUX/X_reg_reg.
+DSP Report: register B1MUX/X_reg_reg is absorbed into DSP MMUX/X_reg_reg.
+DSP Report: register MMUX/X_reg_reg is absorbed into DSP MMUX/X_reg_reg.
+DSP Report: operator MPY is absorbed into DSP MMUX/X_reg_reg.
+DSP Report: operator MPY is absorbed into DSP MMUX/X_reg_reg.
+WARNING: [Synth 8-3331] design DSP has unconnected port CARRYIN
+WARNING: [Synth 8-3331] design DSP has unconnected port CEA
+WARNING: [Synth 8-3331] design DSP has unconnected port CEB
+WARNING: [Synth 8-3331] design DSP has unconnected port CEM
+WARNING: [Synth 8-3331] design DSP has unconnected port CEP
+WARNING: [Synth 8-3331] design DSP has unconnected port CEC
+WARNING: [Synth 8-3331] design DSP has unconnected port CED
+WARNING: [Synth 8-3331] design DSP has unconnected port CECARRYIN
+WARNING: [Synth 8-3331] design DSP has unconnected port CEOPMODE
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[17]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[16]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[15]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[14]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[13]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[12]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[11]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[10]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[9]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[8]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[7]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[6]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[5]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[4]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[3]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[2]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[1]
+WARNING: [Synth 8-3331] design DSP has unconnected port BCIN[0]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:40 ; elapsed = 00:00:49 . Memory (MB): peak = 991.105 ; gain = 629.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping  Report (see note below)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|DSP         | (C+A2*B2)'  | 18     | 17     | 35     | -      | 36     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:48 ; elapsed = 00:00:59 . Memory (MB): peak = 1023.055 ; gain = 661.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:51 ; elapsed = 00:01:02 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5842] Cannot pack DSP OPMODE registers because of constant '1' value. Packing the registers will cause simulation mismatch at initial cycle [D:/verilog/starks/project of DSP/MUX.v:14]
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:51 ; elapsed = 00:01:02 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |    31|
+|3     |DSP48E1_1 |     1|
+|4     |LUT1      |     1|
+|5     |LUT2      |     1|
+|6     |LUT3      |    35|
+|7     |LUT4      |    58|
+|8     |LUT5      |   145|
+|9     |LUT6      |    37|
+|10    |FDRE      |   160|
+|11    |IBUF      |   167|
+|12    |OBUF      |   152|
++------+----------+------+
+
+Report Instance Areas: 
++------+--------------+----------------------+------+
+|      |Instance      |Module                |Cells |
++------+--------------+----------------------+------+
+|1     |top           |                      |   789|
+|2     |  A1MUX       |MUX                   |    18|
+|3     |  B1MUX       |MUX_0                 |    18|
+|4     |  CARRYINMUX  |MUX__parameterized4   |     1|
+|5     |  CARRYOUTMUX |MUX__parameterized4_1 |     1|
+|6     |  CMUX        |MUX__parameterized1   |    48|
+|7     |  DMUX        |MUX_2                 |    23|
+|8     |  MMUX        |MUX__parameterized3   |     1|
+|9     |  OPMUX       |MUX__parameterized2   |   310|
+|10    |  PMUX        |MUX__parameterized1_3 |    48|
++------+--------------+----------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 27 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 1076.672 ; gain = 214.391
+Synthesis Optimization Complete : Time (s): cpu = 00:00:52 ; elapsed = 00:01:03 . Memory (MB): peak = 1076.672 ; gain = 715.559
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 199 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 54 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:05 ; elapsed = 00:01:16 . Memory (MB): peak = 1076.672 ; gain = 776.234
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'D:/verilog/starks/project of DSP/DSP48A1/DSP48A1.runs/synth_1/DSP.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file DSP_utilization_synth.rpt -pb DSP_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.332 . Memory (MB): peak = 1076.672 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Thu Sep  4 21:28:57 2025...
